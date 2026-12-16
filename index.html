@@ -3,45 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>To-Do List – Rim Achour</title>
+  <title>TP Programmation Web/Rim Achour</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="h">
-    <a class="bl" href="../index.html">Retour aux projets</a>
-    <h1>Mes tâches</h1>
+  <header class="sh">
+    <h1>Rim Achour</h1>
   </header>
 
   <main>
-    <section>
-      <form id="taskf">
-        <label for="">Que dois-tu réviser aujourd'hui ?</label>
-        <div class="r">
-          <input id="inp" type="text" maxlength="120" placeholder="Réviser le cours de Java">
-          <button type="submit" class="btn">Ajouter</button>
-        </div>
-        <p id="p" class="p"></p>
-      </form>
-    </section>
+    <nav class="info" aria-label="Informations">
+      <ul>
+        <li>Business Computing, spécialisation BIS</li>
+        <li>ESEN, La Manouba</li>
+        <li>Année universitaire 2026–2027</li>
+      </ul>
+    </nav>
 
-    <section>
-      <div class="tbar">
-        <p id="c" class="c"></p>
-        <div class="fltr">
-          <button type="button" class="btnf active" data-filter="all">Toutes</button>
-          <button type="button" class="btnf" data-filter="active">Actives</button>
-          <button type="button" class="btnf" data-filter="done">Terminées</button>
-        </div>
-      </div>
-      <ul id="tlist" class="tlist"></ul>
-      <p id="m" class="m" hidden></p>
+    <section aria-labelledby="projects-title">
+      <h2 id="projects-title">Mes projets</h2>
+      <ul class="pl">
+        <li><a href="todo-list/index.html">To-Do List</a></li>
+      </ul>
     </section>
   </main>
 
   <footer class="f">
-    <p>Tes tâches sont enregistrées dans ce navigateur.</p>
+    <p>TP Programmation Web</p>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
