@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV / Portfolio – Rim Achour</title>
+  <link rel="stylesheet" href="stylep.css">
+</head>
+<body>
+ <header id="p">
+  <a class="back" href="../index1.html">Retour aux projets</a>
+  <div class="intro">
+    <img src="ma photo.png" alt="Photo de Rim Achour">
+    <div>
+      <h1>Rim Achour</h1>
+      <p>Étudiante en Business Computing, spécialisation BIS – ESEN</p>
+      <p>Étudiante titulaire d’un baccalauréat informatique, je développe mes compétences en bases de données (SQL), en programmation et en développement web.</p>
+      <button type="button" id="btn">Mode sombre / clair</button>
+    </div>
+  </div>
+</header>
+  <main>
+    <nav>
+      <a href="#presentation">Présentation</a>
+      <a href="#formation">Formation</a>
+      <a href="#experiences">Expériences</a>
+      <a href="#competences">Compétences</a>
+      <a href="#projets">Projets</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="p" class="intro">
+      <p>Étudiante titulaire d’un baccalauréat informatique, je développe mes compétences en bases de données (SQL), en programmation et en développement web.</p>
+    </section>
+
+    <section id="formation">
+      <h2>Formation</h2>
+      <article>
+        <h3>Business Computing, spécialisation BIS</h3>
+        <p>ESEN – La Manouba</p>
+      </article>
+      <article>
+        <h3>Baccalauréat informatique</h3>
+      </article>
+      <article>
+        <h3>Certification SQL Associate</h3>
+        <p>DataCamp – novembre 2026</p>
+      </article>
+    </section>
+
+    <section id="experiences">
+      <h2>Expériences</h2>
+      <article>
+        <h3>Decathlon – job saisonnier</h3>
+        <p>Conseil aux clients, gestion de caisse, autonomie et sens des responsabilités.</p>
+      </article>
+      <article>
+        <h3>Enactus – membre pendant 1 année universitaire</h3>
+        <p>Participation aux réunions et aux événements, travail d’équipe.</p>
+      </article>
+      <article>
+        <h3>AIESEC</h3>
+        <p>Promotion de stages et de missions de volontariat internationales, projet « World’s Largest Lesson ».</p>
+      </article>
+      <article>
+        <h3>Scouts (Kachefa)</h3>
+        <p>Missions de bénévolat.</p>
+      </article>
+    </section>
+
+    <section id="competences">
+      <h2>Compétences</h2>
+      <ul class="skills">
+        <li>SQL</li>
+        <li>Python</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>PHP</li>
+        <li>C / C++</li>
+        <li>Java</li>
+      </ul>
+    </section>
+
+    <section id="projets">
+      <h2>Projets</h2>
+      <ul>
+        <li><a href="../todo-list/index.html">To-Do List</a></li>
+        <li><a href="../resto/indexr.html">Site de restaurant</a></li>
+        <li><a href="../convertisseur/index.html">Convertisseur</a></li>
+        <li><a href="../pierre-feuille-ciseaux/index.html">Pierre – Feuille – Ciseaux</a></li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contact-form">
+        <label for="user-name">Nom</label>
+        <input id="user-name" type="text">
+        <label for="user-email">Email</label>
+        <input id="user-email" type="text">
+        <label for="user-message">Message</label>
+        <textarea id="user-message" rows="4"></textarea>
+        <button type="submit">Envoyer</button>
+        <p id="form-status" class="error"></p>
+      </form>
+    </section>
+  </main>
+
+  <button type="button" id="top-btn">Haut</button>
+
+  <footer>
+    <p>TP Programmation Web – Rim Achour</p>
+  </footer>
+<script src="scriptp.js"></script>
+</body>
+</html>

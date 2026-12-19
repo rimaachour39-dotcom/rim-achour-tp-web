@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Restaurant Dar Jasmin</title>
+  <link rel="stylesheet" href="styler.css">
+</head>
+<body>
+  <header>
+    <a class="back" href="../index1.html">Retour aux projets</a>
+    <h1>Dar Jasmin</h1>
+    <nav>
+      <button type="button" id="menu-btn">☰ Menu</button>
+      <ul id="menu">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#carte">La carte</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#reservation">Réservation</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil">
+      <h2>Bienvenue</h2>
+      <p>Cuisine tunisienne traditionnelle, préparée chaque jour avec des produits frais.</p>
+      <img class="hero" src="images/accueil.jpg" alt="Salle du restaurant Dar Jasmin">
+    </section>
+
+    <section id="carte">
+      <h2>La carte</h2>
+      <div class="menu-grid">
+        <article class="dish">
+          <img src="couscous.jpeg" alt="Couscous à l’agneau">
+          <h3>Couscous à l’agneau</h3>
+          <p>18 DT</p>
+        </article>
+        <article class="dish">
+          <img src="brik.jpeg"alt="Brik à l’œuf">
+          <h3>Brik à l’œuf</h3>
+          <p>6 DT</p>
+        </article>
+        <article class="dish">
+          <img src="salade.jpeg" alt="Salade méchouia">
+          <h3>Salade méchouia</h3>
+          <p>7 DT</p>
+        </article>
+        <article class="dish">
+          <img src="makroudh.jpeg" alt="Makroudh au miel">
+          <h3>Makroudh au miel</h3>
+          <p>5 DT</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="apropos">
+      <h2>À propos</h2>
+      <p>Dar Jasmin est une maison de famille transformée en restaurant. Nos recettes viennent de nos grands-mères et notre équipe vous accueille comme chez vous.</p>
+    </section>
+
+    <section id="reservation">
+      <h2>Réservation</h2>
+      <form id="reservation-form">
+        <label for="user-name">Nom</label>
+        <input id="user-name" type="text">
+        <label for="date">Date</label>
+        <input id="date" type="date">
+        <label for="people">Nombre de personnes</label>
+        <input id="people" type="number" value="2">
+        <button type="submit">Réserver</button>
+        <p id="form-status" class="error"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Horaires : lundi au samedi, 12h – 23h. Fermé le dimanche.</p>
+    <p>Adresse : 12 rue de la Médina, Tunis – Tél. : 71 000 000</p>
+  </footer>
+
+  <script src="scriptr.js"></script>
+</body>
+</html>

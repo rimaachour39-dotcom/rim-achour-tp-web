@@ -1,0 +1,101 @@
+:root {
+  --page:#ccdacb;
+  --sheet:#80a3a1;
+  --ink:#0d2b2a;
+  --danger:#5e0a0a;
+  --radius:0.5rem;
+  --ring-offset:2.5rem;
+  --ring-radius:0.8rem;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+  margin:0;
+  padding:1rem 1rem 1rem 2.5rem;
+  font-family:"Lucida Sans", Verdana, sans-serif;
+  line-height:1.5;
+  color:var(--ink);
+  background:var(--page);
+}
+
+header,main,footer{max-width:40rem; margin:0 auto; }
+
+h1{
+  margin:0.25rem 0 0;
+  font-family:Georgia, "Times New Roman", serif;
+  font-size:clamp(2rem, 6vw, 3rem);
+  line-height:1.1;
+}
+
+h2{
+    margin: 0 0 0.5rem; 
+}
+a{
+    color: var(--ink); 
+}
+.back{ 
+    font-size: 0.9rem; 
+}
+section{ 
+    margin-bottom: 1.5rem; 
+}
+
+main{
+  position:relative;
+  margin:1rem auto;
+  padding:1.5rem 1.5rem 1.5rem 2rem;
+  background:var(--sheet);
+  border-radius:1.25rem;
+}
+
+main::before{
+  content:"";
+  position:absolute;
+  top:0;
+  bottom:0;
+  left: calc(-1 * var(--ring-offset));
+  width: calc(var(--ring-offset) + var(--ring-radius));
+  background-image:
+    radial-gradient(circle at var(--ring-offset) 2rem, var(--ring) var(--ring-radius), transparent calc(var(--ring-radius) + 1px)),
+    linear-gradient(to bottom, transparent 1.7rem, var(--bar) 1.7rem, var(--bar) 2.3rem, transparent 2.3rem);
+  background-size:100% 4rem;
+  background-repeat:no-repeat space;
+  pointer-events:none;
+}
+
+label{ 
+    display: block; margin-top: 0.75rem; font-weight: 600; 
+}
+
+input,select,textarea{
+  width:100%;
+  padding:0.6rem 0.75rem;
+  font:inherit;
+  color:#0d2b2a;
+  background:#fff;
+  border:2px solid var(--ink);
+  border-radius:var(--radius);
+}
+
+button{
+  margin-top:0.75rem;
+  padding:0.6rem 1rem;
+  font:inherit;
+  font-weight:600;
+  color:var(--page);
+  background:var(--ink);
+  border:2px solid var(--ink);
+  border-radius:var(--radius);
+  cursor:pointer;
+}
+
+button:hover{ 
+    opacity: 0.85; 
+}
+.result { 
+    font-size: 1.25rem; 
+    font-weight: 700; 
+}

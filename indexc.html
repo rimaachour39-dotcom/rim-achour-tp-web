@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Convertisseur – Rim Achour</title>
+  <link rel="stylesheet" href="stylec.css">
+</head>
+<body>
+  <header>
+    <a class="back" href="../index1.html">Retour aux projets</a>
+    <h1>Convertisseur</h1>
+  </header>
+
+  <main>
+    <form id="converter">
+      <label for="category">Catégorie</label>
+      <select id="category">
+        <option value="length">Longueur</option>
+        <option value="mass">Masse</option>
+        <option value="temperature">Température</option>
+      </select>
+
+      <label for="value">Valeur à convertir</label>
+      <input id="value" type="text" value="1">
+
+      <label for="from">De</label>
+      <select id="from"></select>
+
+      <button type="button" id="swap">Inverser</button>
+
+      <label for="to">Vers</label>
+      <select id="to"></select>
+
+      <p id="error" class="error"></p>
+      <p class="result">Résultat : <span id="result"></span></p>
+    </form>
+  </main>
+
+  <footer>
+    <p>TP Programmation Web – Rim Achour</p>
+  </footer>
+
+  <script src="scriptc.js"></script>
+</body>
+</html>

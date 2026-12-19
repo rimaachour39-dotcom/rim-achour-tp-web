@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pierre – Feuille – Ciseaux</title>
+  <link rel="stylesheet" href="stylej.css">
+</head>
+<body>
+  <header>
+    <a class="back" href="../index1.html">Retour aux projets</a>
+    <h1>Pierre – Feuille – Ciseaux</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>Choisis ton coup</h2>
+      <div class="choices">
+        <button type="button" class="choice" data-choice="pierre">✊ Pierre</button>
+        <button type="button" class="choice" data-choice="feuille">✋ Feuille</button>
+        <button type="button" class="choice" data-choice="ciseaux">✌️ Ciseaux</button>
+      </div>
+      <p id="round-text">À toi de jouer !</p>
+      <p id="result" class="result"></p>
+    </section>
+
+    <section>
+      <h2>Scores</h2>
+      <p>Toi : <span id="player-score">0</span> – Ordinateur : <span id="computer-score">0</span></p>
+      <button type="button" id="reset">Réinitialiser</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>TP Programmation Web – Rim Achour</p>
+  </footer>
+
+  <script src="scriptj.js"></script>
+</body>
+</html>
